@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>EARL_Drsh Portfolio</title>
+</head>
+
+<body data-theme="dark">
+  <!-- Animated Background -->
+  <div class="animated-bg">
+    <div class="bg-circle bg-circle-1"></div>
+    <div class="bg-circle bg-circle-2"></div>
+    <div class="bg-circle bg-circle-3"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="container">
+      <div class="logo">Mostafa</div>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#education" onclick="closeMenu()">Education</a></li>
+        <li><a href="#certifications" onclick="closeMenu()">Certifications</a></li>
+        <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+        <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
+        <li><a href="#services" onclick="closeMenu()">Services</a></li>
+        <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+        <li><a href="#testimonials" onclick="closeMenu()">Testimonials</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        <li>
+          <button class="theme-toggle" onclick="toggleTheme()">
+            <span class="toggle-icon" id="themeIcon">🌙</span>
+            <span id="themeText">Light Mode</span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Cover/Hero Section -->
+  <section id="home">
+    <div class="container">
+      <div class="section-content hero">
+        <div class="hero-visual"></div>
+        <div class="content">
+
+          <h1>Mostafa Ahmed</h1>
+          <p class="title typing-text" id="typingTitle"></p>
+          <p class="tagline">Crafting beautiful, performant, and user-centric web experiences with modern technologies
+          </p>
+          <div class="action-buttons">
+            <a href="#" class="cta-button-small btn-download" onclick="downloadCV(event)">📥 Download CV</a>
+            <a href="https://wa.me/01032161126" target="_blank" class="cta-button-small btn-whatsapp">💬 WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>My Story</h3>
+            <p>I'm a passionate Frontend Developer specializing in React.js and modern web technologies. With a keen eye
+              for design and a love for clean code, I transform ideas into engaging digital experiences.</p>
+            <p>My journey in web development started with curiosity and evolved into a professional career focused on
+              creating scalable, maintainable, and beautiful applications. I don't just follow tutorials—I solve real
+              problems with innovative solutions.</p>
+            <p><strong>What makes me different:</strong> I combine technical expertise with leadership experience,
+              having served as Social Committee Leader and Technical Content Manager. This unique blend allows me to
+              understand both the code and the people behind successful projects.</p>
+          </div>
+          <div class="about-image">
+            <div class="about-visual">🚀</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">9/2022 - 7/2026</p>
+              <h3>Bachelor's Degree in Computer Science</h3>
+              <p>Assuit University</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="education">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Internships</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">12/2025 - 7/2026</p>
+              <h3>React Frontend Web Developer</h3>
+              <p>DigitalEgypt PioneersInitiative (DEPI)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Certifications</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">7/2025 – 8/2025</p>
+              <h3>MEAN-Stack Web Development </h3>
+              <p>National Telecommunication Institute-(NTI)</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">1/2025 – 1/2025</p>
+              <h3>Web Technologies</h3>
+              <p>Information Technology Industry-(ITI)</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">1/2025 – 1/2025</p>
+              <h3>Leaders Training Camp</h3>
+              <p>Assiut University</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon">⚛️</div>
+            <h3>Frontend Development</h3>
+            <div class="skills-container">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React.js</span>
+              <span class="skill-tag">Redux</span>
+              <span class="skill-tag">TypeScript</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎨</div>
+            <h3>Styling & Design</h3>
+            <div class="skills-container">
+              <span class="skill-tag">Tailwind CSS</span>
+              <span class="skill-tag">Bootstrap</span>
+              <span class="skill-tag">Material UI</span>
+              <span class="skill-tag">SASS/SCSS</span>
+              <span class="skill-tag">Responsive Design</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔧</div>
+            <h3>Backend & Tools</h3>
+            <div class="skills-container">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">Git/GitHub</span>
+              <span class="skill-tag">RESTful APIs</span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-icon">🚀</div>
+            <h3>Specializations</h3>
+            <div class="skills-container">
+              <span class="skill-tag">Performance Optimization</span>
+              <span class="skill-tag">SEO Best Practices</span>
+              <span class="skill-tag">Testing (Jest)</span>
+              <span class="skill-tag">CI/CD</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Work Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">2023 - Present</p>
+              <h3>Freelance Frontend Developer</h3>
+              <p>Delivering custom web solutions for clients worldwide. Specialized in React-based applications with
+                focus on performance and user experience.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">2022 - 2023</p>
+              <h3>Junior Frontend Developer - Tech Startup</h3>
+              <p>Collaborated with cross-functional teams to build responsive web applications. Implemented new features
+                and optimized existing codebase for better performance.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <p class="timeline-date">2021 - 2022</p>
+              <h3>Web Development Intern - Digital Agency</h3>
+              <p>Assisted in developing client websites using HTML, CSS, and JavaScript. Gained hands-on experience with
+                modern development workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Services I Offer</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <div class="card-icon">🌐</div>
+            <h3>Web Application Development</h3>
+            <p>Full-featured web applications built with React.js, Redux, and modern JavaScript. Scalable, maintainable,
+              and performant solutions tailored to your needs.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">📱</div>
+            <h3>Responsive Website Design</h3>
+            <p>Mobile-first, responsive websites that look stunning on all devices. Pixel-perfect implementations of
+              your designs with attention to detail.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">⚡</div>
+            <h3>Performance Optimization</h3>
+            <p>Speed up your existing website with code optimization, lazy loading, and best practices. Improve Core Web
+              Vitals and SEO rankings.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🔄</div>
+            <h3>API Integration</h3>
+            <p>Seamless integration of third-party APIs and services. RESTful API consumption and state management with
+              Redux or Context API.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🎯</div>
+            <h3>UI/UX Implementation</h3>
+            <p>Transform Figma/Adobe XD designs into pixel-perfect, interactive interfaces. Focus on accessibility and
+              user experience.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon">🛠️</div>
+            <h3>Maintenance & Support</h3>
+            <p>Ongoing support, bug fixes, and feature additions for your existing projects. Keep your application
+              up-to-date with latest technologies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image pro-1"></div>
+            <div class="project-content">
+              <h3>TodoList</h3>
+              <p>Built a React To-Do List app with CRUD task functionality and local Storage persistence, using Material
+                UI for a
+                responsive and user-friendly interface.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Tailwind</span>
+                <span class="project-tag">js</span>
+                <span class="project-tag">React</span>
+                <span class="project-tag">Material UI</span>
+              </div>
+              <div class="project-links">
+                <a href="https://mostafa-ahmed-411.github.io/React_TodoList/" class="project-link">Live Demo</a>
+                <a href="https://github.com/Mostafa-Ahmed-411/React_TodoList" class="project-link">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="project-card">
+            <div class="project-image pro-2"></div>
+            <div class="project-content">
+              <h3>Product Manager System</h3>
+              <p>Developed a vanilla JavaScript product management system supporting full CRUD operations, dynamic price
+                calculations, real-time filtering, and persistent storage using local Storage, with a focus on clean UI
+                updates and efficient DOM manipulation.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">Bootstrap</span>
+                <span class="project-tag">js</span>
+              </div>
+              <div class="project-links">
+                <a href="https://mostafa-ahmed-411.github.io/Product_Manager_System/" class="project-link">Live Demo</a>
+                <a href="https://github.com/Mostafa-Ahmed-411/Product_Manager_System" class="project-link">GitHub</a>
+              </div>
+            </div>
+          </div>
+
+
+          <div class="project-card">
+            <div class="project-image pro-3"></div>
+            <div class="project-content">
+              <h3>INOVA Website</h3>
+              <p>Built a responsive corporate website using HTML5, CSS3, and Bootstrap, featuring services, portfolio,
+                blog, and
+                contact sections with a clean UI/UX focus.</p>
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">CSS3</span>
+                <span class="project-tag">Bootstrap</span>
+              </div>
+              <div class="project-links">
+                <a href="https://mostafa-ahmed-411.github.io/INOVA/" class="project-link">Live Demo</a>
+                <a href="https://github.com/Mostafa-Ahmed-411/INOVA" class="project-link">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <div class="container">
+      <div class="section-content">
+        <h2 class="section-title">Client Testimonials</h2>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="testimonial-text">"Mostafa delivered an exceptional e-commerce platform that exceeded our
+              expectations. His attention to detail and technical expertise made the entire process smooth and
+              professional."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">AS</div>
+              <div class="author-info">
+                <h4>Ahmed Salem</h4>
+                <p>CEO, TechStore</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-text">"Working with Mostafa was a game-changer for our business. He transformed our
+              outdated website into a modern, fast, and user-friendly platform. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">SM</div>
+              <div class="author-info">
+                <h4>Sarah Mohamed</h4>
+                <p>Marketing Director, Creative Agency</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-text">"The analytics dashboard Mostafa built for us has become an essential tool for
+              our team. His ability to understand complex requirements and deliver clean solutions is impressive."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">KH</div>
+              <div class="author-info">
+                <h4>Khaled Hassan</h4>
+                <p>Product Manager, Data Analytics Inc</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <p class="testimonial-text">"Mostafa's work ethic and communication skills are outstanding. He kept us
+              updated throughout the project and delivered exactly what we needed, on time and within budget."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">LM</div>
+              <div class="author-info">
+                <h4>Layla Mahmoud</h4>
+                <p>Founder, StartupHub</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-content contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p style="color: var(--text-secondary); font-size: 1.2rem; max-width: 700px; margin: 0 auto 3rem;">
+          Ready to start your project? I'm available for freelance work, collaborations, and full-time opportunities.
+          Let's create something amazing together!
+        </p>
+
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <a href="mailto:mostafa.ahmed.50m@gmail.com">mostafa.ahmed.50m@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💼</div>
+            <a href="https://www.linkedin.com/in/mostafa-ahmed-drsh411" target="_blank">LinkedIn</a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💻</div>
+            <a href="https://github.com/Mostafa-Ahmed-411" target="_blank">GitHub</a>
+          </div>
+        </div>
+
+        <a href="mailto:mostafa.ahmed.50m@gmail.com" class="cta-button" style="margin-top: 2rem;">Send Me a Message</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Mostafa. All rights reserved. Built with passion and modern web technologies.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">💼</a>
+        <a href="#" class="social-link">💻</a>
+        <a href="#" class="social-link">📧</a>
+        <a href="#" class="social-link">🐦</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./main.js"></script>
+</body>
+
+</html>
